@@ -1,0 +1,19 @@
+/* 공통 컨테이너 */
+#container {
+    padding: 200rem 0;
+
+    .title {
+      font-size: 65rem;
+      font-weight: 700;
+      color: var(--black);
+    }
+}
+
+
+@media screen and (max-width: 1280px) {
+  .pc { display: none !important; }
+}
+
+@media screen and ( min-width:1281px){
+	.mo{ display: none !important; }
+}

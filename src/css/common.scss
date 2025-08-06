@@ -1,0 +1,26 @@
+/* common */
+@use './_var';
+@use './reset';
+@use './layout';
+@use './font';
+
+/* lib */
+@import url('./lib/aos.min.css');
+@import url('./lib/swiper-bundle.min.css');
+
+:root {
+	--color-ci: #C5171E;
+	--white: #fff;        
+	--black: #000;        
+	--kor: "Pretendard", sans-serif;
+	--eng: "", sans-serif;
+}
+
+::-webkit-scrollbar{
+  display:none;
+}
+
+::selection{
+  background-color: var(--color-ci);
+  color: var(--white);
+}

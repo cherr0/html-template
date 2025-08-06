@@ -1,0 +1,19 @@
+// SCSS의 'VAR, MIXIN, FUNCTION을 공통으로 사용하기 위한 목적
+
+/* ELLIPSIS */
+@mixin ellip($col: 1) {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: wrap;
+
+	@if ($col == 1) {
+		white-space: nowrap;
+	} @else {
+		display: -webkit-box;
+		box-orient: vertical;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: $col;
+	}
+}
+
+$lang: '/'; /* #{$lang} */
